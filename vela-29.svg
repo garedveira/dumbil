@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" width="27.07" height="103.55" viewBox="0 0 27.07 103.55">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-5 {
+        stroke: #cecece;
+      }
+
+      .cls-1, .cls-6, .cls-7 {
+        stroke-width: 1.89px;
+      }
+
+      .cls-2 {
+        stroke: #969696;
+        stroke-width: 2.84px;
+      }
+
+      .cls-3 {
+        stroke: #777;
+        stroke-width: .95px;
+      }
+
+      .cls-8 {
+        fill: #b7b7b7;
+      }
+
+      .cls-8, .cls-9, .cls-10, .cls-11, .cls-12 {
+        stroke-width: 0px;
+      }
+
+      .cls-9 {
+        fill: #494949;
+      }
+
+      .cls-4 {
+        stroke: #afafaf;
+        stroke-width: 1.42px;
+      }
+
+      .cls-10 {
+        fill: #969696;
+      }
+
+      .cls-5 {
+        stroke-width: 3.79px;
+      }
+
+      .cls-6 {
+        stroke: #fff;
+      }
+
+      .cls-11 {
+        fill: #444;
+      }
+
+      .cls-7 {
+        stroke: #8e8e8e;
+      }
+
+      .cls-12 {
+        fill: #cecece;
+      }
+    </style>
+  </defs>
+  <rect class="cls-10" x="5.43" y="46.71" width="17.16" height="50.7" rx=".58" ry=".58"/>
+  <line class="cls-6" x1="11.32" y1="69.05" x2="11.32" y2="95.8"/>
+  <path class="cls-12" d="M7.58,31.42h12.86c.27,0,.5.22.5.5v14.81H7.08v-14.81c0-.27.22-.5.5-.5Z"/>
+  <path class="cls-12" d="M9.04,11.7h10.01c.53,0,.96.43.96.96v19.43h-11.92V12.66c0-.53.43-.96.96-.96Z"/>
+  <rect class="cls-11" x="8.05" y="9.75" width="11.92" height="2.5" rx=".66" ry=".66"/>
+  <rect class="cls-9" x="12.58" y="97.37" width="2.87" height="2.5"/>
+  <path class="cls-11" d="M12.76,0h2.51C16.04,0,16.67.63,16.67,1.4v8.67h-5.32V1.4C11.36.63,11.98,0,12.76,0Z"/>
+  <rect class="cls-8" x=".96" y="49.55" width="26.11" height="9.91" rx="1.71" ry="1.71"/>
+  <rect class="cls-8" x=".96" y="61.36" width="26.11" height="6.2" rx="1.54" ry="1.54"/>
+  <line class="cls-1" x1="4.55" y1="95.28" x2="23.48" y2="90.28"/>
+  <line class="cls-1" x1="4.55" y1="91.89" x2="23.48" y2="86.9"/>
+  <line class="cls-1" x1="4.55" y1="88.47" x2="23.48" y2="83.47"/>
+  <line class="cls-1" x1="4.55" y1="85.09" x2="23.48" y2="80.09"/>
+  <line class="cls-1" x1="4.55" y1="81.86" x2="23.48" y2="76.87"/>
+  <line class="cls-1" x1="4.55" y1="78.76" x2="23.48" y2="73.77"/>
+  <line class="cls-1" x1="4.55" y1="75.5" x2="23.48" y2="70.5"/>
+  <line class="cls-1" x1="4.64" y1="72.07" x2="9.03" y2="70.9"/>
+  <line class="cls-1" x1="18.94" y1="94.67" x2="23.33" y2="93.51"/>
+  <line class="cls-5" x1="8.02" y1="27.77" x2="19.74" y2="27.77"/>
+  <line class="cls-5" x1="8.02" y1="22.39" x2="19.74" y2="22.39"/>
+  <line class="cls-5" x1="8.02" y1="16.89" x2="19.74" y2="16.89"/>
+  <path class="cls-3" d="M11.37,8.74c1.78-.57,3.56-1.14,5.34-1.71"/>
+  <path class="cls-3" d="M11.37,7.23c1.78-.57,3.56-1.14,5.34-1.71"/>
+  <path class="cls-3" d="M11.37,5.74c1.78-.57,3.56-1.14,5.34-1.71"/>
+  <path class="cls-3" d="M11.37,4.23c1.78-.57,1.77-.58,3.55-1.15"/>
+  <path class="cls-3" d="M14.25,9.31c1.78-.57.72-.24,2.5-.81"/>
+  <path class="cls-2" d="M14.12,101.89c.17.06,2.91.9,5.14-.95,1.93-1.6,1.92-3.95,1.91-4.25"/>
+  <line class="cls-4" x1="7.18" y1="45.08" x2="7.18" y2="33.06"/>
+  <line class="cls-4" x1="12.73" y1="29.01" x2="19.62" y2="29.01"/>
+  <path class="cls-4" d="M10.8,24.23c1.12.02,5,.07,8.69,0,.85-.02,1.84-.82,1.89-1.57"/>
+  <line class="cls-4" x1="7.6" y1="18.58" x2="12.31" y2="18.58"/>
+  <line class="cls-4" x1="20.83" y1="45.93" x2="20.83" y2="39.04"/>
+  <line class="cls-7" x1="15.94" y1="67.68" x2="24.14" y2="67.56"/>
+  <line class="cls-7" x1="4.46" y1="49.55" x2="13.34" y2="49.55"/>
+  <path class="cls-7" d="M.95,55.17c.04.99-.46,4.33,3.1,4.35,2.92.02,6.43.04,9.65-.06"/>
+  <line class="cls-6" x1="10.32" y1="32.51" x2="10.32" y2="45.56"/>
+  <line class="cls-6" x1="10.32" y1="26.89" x2="10.32" y2="28.52"/>
+  <line class="cls-6" x1="10.2" y1="20.97" x2="10.2" y2="22.54"/>
+  <line class="cls-6" x1="10.2" y1="15.53" x2="10.2" y2="16.38"/>
+  <line class="cls-6" x1="9.07" y1="52.13" x2="13.74" y2="52.13"/>
+  <line class="cls-6" x1="10.28" y1="63.33" x2="10.28" y2="63.49"/>
+</svg>

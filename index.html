@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <link rel="icon" href="favicon-dumbil-61.svg" type="image/x-icon">
+
+
+  <title>Dumbil</title>
+</head>
+<body>
+
+  <div class="top-bar"></div>
+
+ <div class="scroll-navbar" id="scrollNavbar">
+ 
+
+  
+    <span class="scroll-line top"></span>
+    <span class="scroll-line bottom"></span>
+  </button>
+</div>
+ 
+  <!-- Botão de menu -->
+  <button class="hamburger menu-toggle">
+    <div class="circle">
+      <span class="line top-line"></span>
+      <span class="line bottom-line"></span>
+    </div>
+  </button>
+
+  <!-- Menu Fullscreen -->
+  <div class="fullscreen-menu">
+    <div class="menu-header">
+      <img class="logobranco" src="logodumbilbranco-57.svg" alt="logo branco">
+      <button class="hamburger close-button menu-toggle">
+        <div class="circle">
+          <span class="line top-line"></span>
+          <span class="line bottom-line"></span>
+        </div>
+      </button>
+    </div>
+
+    <div class="menu-buttons">
+      <button class="menu-button">
+        <a href="motor.html">
+        <img src="menu1-ilus-04.svg" alt="menu1" class="menu-img-1">
+        </a>
+      </button>
+      <button class="menu-button">
+         <a href="euro.html">
+        <img src="menu2-ilust-12.svg" alt="menu2" class="menu-img-2">
+        </a>
+      </button>
+      <button class="menu-button">
+         <a href="pneuar.html">
+        <img src="menu3-ilus-13.svg" alt="menu3" class="menu-img-3">
+        </a>
+      </button>
+      <button class="menu-button">
+         <a href="oleo.html">
+        <img src="menu4-ilus-14.svg" alt="menu4" class="menu-img-4">
+        </a>
+      </button>
+    </div>
+  </div>
+
+  <!-- Conteúdo principal -->
+  <div class="main-content">
+
+    <img href="page.html" class="logopreto" src="dumbillogopreto-55.svg" alt="logo preto">
+
+    <div class="hero-container">
+        <!-- <img class="bilhp" src="bilhp-02.svg" alt="bil home page"> -->
+        
+        
+<video class="bilhp" autoplay loop muted id="meuVideoGif">
+  <source src="billbiggerhp.webm" type="video/webm">
+</video>
+
+
+<script>
+  document.getElementById("meuVideoGif").playbackRate = 1; // 2x mais rápido
+</script>
+
+    </div>
+
+<main class="mainbody-content">
+ <div class="socials">
+    <a href="https://www.instagram.com/garfpv/" target="_blank" rel="noopener">
+  <button class="bottoninsta">
+    <i class="fab fa-instagram"></i>
+  </button>
+    </a>
+<a href="https://www.behance.net/eddvieira" target="_blank" rel="noopener">
+  <button class="botbehance">
+    <i class="fab fa-behance"></i>
+  </button>
+</a>
+<a href="https://www.linkedin.com/in/edgar-vieira-2937b0304/" target="_blank" rel="noopener">
+  <button class="botlinkedin">
+    <i class="fab fa-linkedin"></i>
+  </button>
+</a>
+</div>
+</main>
+
+
+
+<!-- barra scroolll -->
+
+
+
+    <div class="bot-bar">
+      <div class="scroll-wrapper">
+        <div class="scroll-content">
+          <!-- Bloco 1 -->
+          <div class="scroll-items">
+            <div class="item">
+              <img src="dumbicon-56.svg" class="icon" />
+              <p class="bot-text">WELCOME</p>
+            </div>
+            <div class="item">
+              <img src="dumbicon-56.svg" class="icon" />
+              <p class="bot-text1">YOUR CAR FRIEND</p>
+            </div>
+          </div>
+          <!-- Bloco 2 -->
+          <div class="scroll-items">
+            <div class="item">
+              <img src="dumbicon-56.svg" class="icon" />
+              <p class="bot-text">WELCOME</p>
+            </div>
+            <div class="item">
+              <img src="dumbicon-56.svg" class="icon" />
+              <p class="bot-text1">YOUR CAR FRIEND</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <div class="risco-diagonal"></div>
+  <div class="risco-diagonal-2"></div>
+  <div class="risco-diagonal-3"></div>
+
+
+<section id="sobre" class="about-section">
+
+  
+    <div class="about-image">
+      <img src="bilsobre-02.svg" alt="Sobre nós" />
+    </div>
+    <div class="about-text">
+      <h2>Quem sou eu?</h2>
+      <p>
+       Eu sou o Bil, o teu parceiro que te vai ensinar tudo o que precisar saber sobre carros. Com a Dumbil, vamos te apresentar infografias simples e claras, para que as tuas dúvidas sobre o tema sejam esclarecidas da melhor maneira!
+    
+      </p>
+      <p>
+        Pront@ para aprender mais sobre carros?
+      </p>
+    </div>
+ 
+</section>
+
+  <!-- JavaScript -->
+  <script>
+  // Animação gradiente com rato
+  document.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth) * 100;
+    const blueStart = Math.max(0, x - 2.5);
+    const blueEnd = Math.min(100, x + 2.5);
+
+    const gradient = `
+      linear-gradient(to right,
+        #F9BA1C 0%,
+        #06188E ${blueStart}%,
+        #06188E ${blueEnd}%,
+        #27221F 100%)
+    `;
+    document.querySelector('.top-bar').style.background = gradient;
+  });
+
+  // Alternar menu
+  const fullscreenMenu = document.querySelector('.fullscreen-menu');
+  const toggleButtons = document.querySelectorAll('.menu-toggle');
+  const hamburgerButtons = document.querySelectorAll('.hamburger');
+
+  toggleButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      document.body.classList.toggle('menu-open');
+
+      // Forçar reinício da animação ao abrir
+      fullscreenMenu.classList.remove('animate-open');
+      void fullscreenMenu.offsetWidth; // força reflow
+      fullscreenMenu.classList.add('animate-open');
+
+      // Alternar animação do ícone do botão
+      hamburgerButtons.forEach(hamburger => {
+        hamburger.classList.toggle('active');
+      });
+    });
+  });
+
+  
+  let lastScrollY = window.scrollY;
+  const scrollNavbar = document.getElementById('scrollNavbar');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50 && window.scrollY > lastScrollY) {
+      scrollNavbar.classList.add('show');
+    } else if (window.scrollY < 100) {
+      scrollNavbar.classList.remove('show');
+    }
+    lastScrollY = window.scrollY;
+  });
+
+  function toggleMenu() {
+    document.body.classList.toggle('menu-open');
+  }
+
+</script>
+
+
+<footer id="footer" class="site-footer">
+  <div class="footer-container">
+    
+    <div class="footer-column">
+      <h4>Sobre</h4>
+      <p>Dumbil é um projeto, com base em dicas e no ensino básico de carros para aqueles que buscam informações mais acessíveis e apresentadas de forma dinâmica.
+    
+      </p>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#home">Início</a></li>
+       
+      </ul>
+    </div>
+    
+    <div class="footer-icons">
+  <a href="https://www.instagram.com/garfpv" class="footer-icon">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.behance.net/eddvieira" class="footer-icon">
+    <i class="fab fa-behance"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/edgar-vieira-2937b0304/" class="footer-icon">
+    <i class="fab fa-linkedin"></i>
+  </a>
+</div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; FBAUP LCD 2024/25 Edgar Vieira. Todos os direitos reservados.</p>
+  </div>
+  <img class="ilusfoot" src="footerilus-29-29.svg">
+</footer>
+</body>
+</html>
